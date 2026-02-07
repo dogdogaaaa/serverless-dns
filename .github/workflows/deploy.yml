@@ -30,7 +30,7 @@ jobs:
         uses: denoland/deployctl@v1
         with:
           project: "mshuo-serverless-96"
-          entrypoint: "/src/server-done.ts"
+          entrypoint: "/src/server-deno.ts"
           root: ""
           
           
